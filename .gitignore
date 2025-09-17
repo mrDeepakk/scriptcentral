@@ -1,0 +1,42 @@
+# =========================
+# Global
+# =========================
+node_modules/
+dist/
+build/
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Frontend (React.js)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.parcel-cache
+frontend/.turbo
+
+# =========================
+# Backend (Node.js / Express)
+# =========================
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/logs/
+backend/debug.log
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+# Optional: If using coverage/testing
+coverage/
+.nyc_output/
